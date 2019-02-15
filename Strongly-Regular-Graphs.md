@@ -2,8 +2,6 @@
 
 Suppose that G is a finite graph in which any two vertices have precisely one common neighbor. Then there is a vertex which is adjacent to all other vertices.
 
-Proof
-
 ![](https://i.ibb.co/sKbtTNz/Untitled-drawing.png)
 
 ## References
