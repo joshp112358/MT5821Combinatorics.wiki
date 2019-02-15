@@ -14,7 +14,7 @@ Proof: Note, in the graph C_4, between two non-adjacent vertices, they have 2 co
 ### Claim 1.2: Any 2 non-adjacent vertices have the same degree
 Proof: Let u be a vertex in G and have k neighbors, w_1, w_2, ..., w_k. 
 
-![](https://i.ibb.co/82XdjkR/Untitled-drawing-1.png)
+![](https://i.ibb.co/NZSnXFS/Untitled-drawing.jpg)
 
 ## References
 https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_paper.pdf
