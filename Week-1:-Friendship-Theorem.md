@@ -34,6 +34,7 @@ Note the two standard facts. A is a real symmetric matrix with 0s on the diagona
 ### Claim 2.1: A
 
 ##References
+
 https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_paper.pdf
 
 [C4]: http://chart.apis.google.com/chart?cht=tx&chl=C_4
