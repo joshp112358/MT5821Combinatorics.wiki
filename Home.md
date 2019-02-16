@@ -6,7 +6,7 @@ http://www-groups.mcs.st-andrews.ac.uk/~pjc/Teaching/MT5821/
 Graphics were made using Google Drawings and uploading them to ImgBB. Latex is written using a google text api. 
 
 ## Week 1: Strongly Regular Graphs
-- ![Friendship Theorem](https://github.com/joshp112358/MT5821Combinatorics/wiki/Week-1:-Friendship-Theorem)
+- [Friendship Theorem](https://github.com/joshp112358/MT5821Combinatorics/wiki/Week-1:-Friendship-Theorem)
 - Moore Graphs 
 - Strongly Regular Graphs
 
