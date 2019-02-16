@@ -32,7 +32,8 @@ Let A be the adjacency matrix of G, let I be the identity matrix, and let J be t
 
 I will note and prove a few standard facts about A.
 
-   1.  A is a real symmetric matrix with 0s on the diagonal and 0's and 1's every else. 
+   1.  A is a real symmetric matrix with 0s on the diagonal and 0's and 1's every else. Because of regularity, its 
+       rows and columns sum to k. 
 
    2.  Let V(G) = ![vik]. Then the sum of the ith column, (or ith row) is precisely the valency of ![vi]. 
 
