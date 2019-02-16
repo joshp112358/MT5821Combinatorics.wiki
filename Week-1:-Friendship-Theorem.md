@@ -25,7 +25,15 @@ G is either regular or not regular. In step 2, the regular case will be consider
 If it is not regular, consider vertices a and b, which have different valencies. By the contrapositive of Claim 1.2, a and b are necessarily connected, and by the Friendship condition, there exists one vertex c that is connected to both of them, where deg(c) =! deg(a) =! deg(b). Any further vertex x is joined to precisely one of a or b, but not both, by the C4 Condition. If x is adjacent to a then all other vertices are adjacent to a, as per the image below. Hence if G is not regular, it is a friendship graph
 ![](https://i.ibb.co/0rTH5LM/Untitled-drawing-1.png)
 
-## Step 2: Show that the only regular graph satisfying the friendship condition is a triangle, which is not a counterexample. In other words, show that G has valency 2. 
+## Step 2: Show that the only regular graph satisfying the friendship condition is a triangle, which is not a counterexample. In other words, show that G has valency k = 2. 
+
+Let G be a finite graph in which any two vertices have precisely one common neighbor, and let G be k-regular. 
+Let A be the adjacency matrix of G, let I be the identity matrix, and let J be the all-1 matrix. 
+Note the two standard facts. A is a real symmetric matrix with 0s on the diagonal and 0's and 1's every else. Let V(G) = ![vik]. Then the sum of the ith column, (or ith row) is precisely the valency of v_i. 
+
+### Claim 2.1: A
+
+##References
 https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_paper.pdf
 
 [C4]: http://chart.apis.google.com/chart?cht=tx&chl=C_4
@@ -36,3 +44,5 @@ https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_pa
 [mi]: http://chart.apis.google.com/chart?cht=tx&chl=m_i
 [w1x]: http://chart.apis.google.com/chart?cht=tx&chl=w_1,w_2,x,
 [x]: http://chart.apis.google.com/chart?cht=tx&chl=x
+[vik]: http://chart.apis.google.com/chart?cht=tx&chl=[v_1,v_2,...,v_k]
+[vi]: http://chart.apis.google.com/chart?cht=tx&chl=v_i
