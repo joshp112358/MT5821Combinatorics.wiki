@@ -32,8 +32,13 @@ Let A be the adjacency matrix of G, let I be the identity matrix, and let J be t
 Note the two standard facts. A is a real symmetric matrix with 0s on the diagonal and 0's and 1's every else. Let V(G) = ![vik]. Then the sum of the ith column, (or ith row) is precisely the valency of v_i. 
 
 ### Claim 2.1:  k is an eigenvalue of A with eigenvector ![All1] 
-Proof:
+Proof: Av = kv. 
 
+### Claim 2.2. A^2 = ....
+
+### Claim 2.3 k can be blah
+
+### Claim 2.4 k=2
 ## References
 
 https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_paper.pdf
@@ -48,4 +53,4 @@ https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_pa
 [x]: http://chart.apis.google.com/chart?cht=tx&chl=x
 [vik]: http://chart.apis.google.com/chart?cht=tx&chl=[v_1,v_2,...,v_k]
 [vi]: http://chart.apis.google.com/chart?cht=tx&chl=v_i
-[All1]: http://chart.apis.google.com/chart?cht=tx&chl=(1,...,1)^T
+[All1]: http://chart.apis.google.com/chart?cht=tx&chl=v=(1,...,1)^T
