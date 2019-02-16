@@ -34,15 +34,14 @@ I will note and prove a few standard facts about A.
 
    1.  A is a real symmetric matrix with 0s on the diagonal and 0's and 1's every else. 
 
-   2.  Let V(G) = ![vik]. Then the sum of the ith column, (or ith row) is precisely the valency of ![v_i]. 
+   2.  Let V(G) = ![vik]. Then the sum of the ith column, (or ith row) is precisely the valency of ![vi]. 
 
    3.  k is an eigenvalue of A with eigenvector ![All1] 
 
        Proof: This is equivalent to saying Av = kv. Note ![Av]
    4. The ij-th entry of ![A2] is the number of paths of length 2 between vertices ![vi] and ![vj]
 
-### Claim 2.2. A^2 = ....
-
+### Claim 2.2. 
 ### Claim 2.3 k can be blah
 
 ### Claim 2.4 k=2
@@ -64,3 +63,4 @@ https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_pa
 [All1]: http://chart.apis.google.com/chart?cht=tx&chl=v=(1,...,1)^T
 [Av]: http://chart.apis.google.com/chart?cht=tx&chl=Av=[k,...,k]^T=kv
 [A2]: http://chart.apis.google.com/chart?cht=tx&chl=A^2
+[A2=]: http://chart.apis.google.com/chart?cht=tx&chl=A^2
