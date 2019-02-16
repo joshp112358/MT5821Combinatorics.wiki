@@ -1,4 +1,4 @@
-# Theorem 1: The Friendship Theorem (Erdös, Rényi, Sós) 
+# The Friendship Theorem (Erdös, Rényi, Sós) 
 
 Suppose that G is a finite graph in which any two vertices have precisely one common neighbor. Then there is a vertex which is adjacent to all other vertices.
 
