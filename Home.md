@@ -2,6 +2,9 @@
 Notes from Course and Implementations
 http://www-groups.mcs.st-andrews.ac.uk/~pjc/Teaching/MT5821/
 
+## How to contribute
+Graphics were made using Google Drawings and uploading them to ImgBB. Latex is written using a google text api. 
+
 ## Week 1: Strongly Regular Graphs
 - Friendship Theorem 
 - Moore Graphs 
