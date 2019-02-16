@@ -10,7 +10,7 @@ Suppose that G is a finite graph in which any two vertices have precisely one co
 
 Let G be a friendship graph, a finite graph in which any two vertices have exactly one common neighbor.
 
-### Claim 1.1: ![c4] is not a subgraph of G and the maximum distance between two vertices is 2. 
+### Claim 1.1 (![c4] condition): ![c4] is not a subgraph of G and the maximum distance between two vertices is 2. 
 Proof: Note, in the graph ![c4], between two non-adjacent vertices, they have 2 common neighbors, which contradicts the hypothesis of the theorem. Moreover, between 2 non-adjacent vertices v and w, they have one common neighbor u, and hence the maximum path is of length 2, (uvw forms a path of length 2).
 
 ### Claim 1.2: Any 2 non-adjacent vertices have the same degree
