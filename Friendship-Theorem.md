@@ -11,16 +11,16 @@ Suppose that G is a finite graph in which any two vertices have precisely one co
 Let G be a friendship graph, a finite graph in which any two vertices have exactly one common neighbor.
 
 ### Claim 1.1 (![c4] condition and Path-2 condition): ![c4] is not a subgraph of G and the maximum distance between two vertices is 2. 
-Proof: Note, in the graph ![c4], between two non-adjacent vertices, they have 2 common neighbors, which contradicts the hypothesis of the theorem. Moreover, between 2 non-adjacent vertices v and w, they have one common neighbor u, and hence the maximum path is of length 2, (uvw forms a path of length 2).
+Proof: Note, in the graph ![c4], two non-adjacent vertices have 2 common neighbors, which contradicts the hypothesis of the theorem. Moreover, between 2 non-adjacent vertices u and w, they have one common neighbor v, and hence the maximum path is of length 2, (uvw forms a path of length 2).
 
 ### Claim 1.2: Any 2 non-adjacent vertices have the same degree
 Proof:
-Let u be a vertex in G and have k neighbors, ![w1k]. If v, a vertex in G, is not adjacent to u, then v is adjacent to one of ![w1k], say ![w2]. Moreover, to satisfy the friendship conditions, there exists vertex in ![w1k], say ![w1], that is adjacent to ![w2]. Likewise there exists vertex ![x] adjacent to v and x. By the Path-2 condition, there must exist vertices ![mi] between ![w3k] and v, and none of these ![mi] are adjacent to ![w1x], by the ![C4] condition. Note, no extra edges exist between ![mi] and ![w3k], by the ![C4] condition, so there are precisely k-2 such ![mi]s. This implies deg(u) <= deg(v), and by symmetry, deg(u) = deg(v).
+Let u be a vertex in G and have k neighbors, ![w1k]. If v, a vertex in G, is not adjacent to u, then v is adjacent to one of ![w1k], say ![w2]. Moreover, to satisfy the friendship conditions, there exists vertex in ![w1k], say ![w1], that is adjacent to ![w2]. Likewise there exists vertex ![x] adjacent to v and x. By the Path-2 condition, there must exist vertices ![mi] between ![w3k] and v, and none of these ![mi] are adjacent to ![w1x], by the ![C4] condition. Note, no extra edges exist between ![mi] and ![w3k], by the ![C4] condition, so there are precisely k-2 such ![mi]s. This implies deg(u) <= deg(v), and by symmetry, deg(v) <= deg(u), which implies deg(u) = deg(v).
 ![](https://i.ibb.co/JHW213n/final-friendship-graph.png)
 
+### Claim 1.3: G is either regular or a windmill graph
 
-
-## References
+## Step 2: Show that the only regular graph satisfying the friendship condition is a triangle, which is not a counterexample. 
 https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_paper.pdf
 
 [C4]: http://chart.apis.google.com/chart?cht=tx&chl=C_4
