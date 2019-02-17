@@ -35,25 +35,32 @@ I will note and prove a few standard facts about A.
    1.  A is a real symmetric matrix with 0s on the diagonal and 0's and 1's every else. Because of regularity, its 
        rows and columns sum to k. 
    2.  Let V(G) = ![vik]. Then the sum of the ith column, (or ith row) is precisely the valency of ![vi]. 
-   3.  k is an eigenvalue of A with eigenvector ![All1] This is equivalent to saying Av = kv. Note ![Av]
-   4. The ij-th entry of ![A2] is the number of paths of length 2 between vertices ![vi] and ![vj]
+   3.  k is an eigenvalue of A with eigenvector ![All1] This is equivalent to saying Av = kv. Note ![Av].
+   4. The ij-th entry of ![A2] is the number of paths of length 2 between vertices ![vi] and ![vj].
+   5. Let A be a n×n real symmetric matrix. Then there is an orthogonal matrix P such that P−1AP is diagonal. 
+      Equivalently, there is an orthonormal basis for Rn consisting of eigenvectors of A.
 
 ![](https://i.ibb.co/h7YMmTZ/Untitled-drawing-2.png)
-### Claim 2.2. ![A2] = kI + (J - I) 
+### Claim 2.1: ![A2] = kI + (J - I) 
 ![](https://i.ibb.co/vqDTZnL/Untitled-drawing-4.png)
 Proof: 
 If i != j, by the Path-2 condition, there exists a path of distance 2 between any 2 vertices, and hence the ijth entry of ![A2] is 1. 
 If i = j, then the ijth entry is a_i inner product a_i, where a_i is the ith column (or row) of A, and hence this is precisely the valency of G. 
 To create the equation, one takes kI, add J, and eliminate over counting by subtracting I. 
-### Claim 2.3 The eigenvalues of A^2 are n + k - 1 = k^2 and k-1 which implies the eigenvalues of A are k and sqrt(k-1).
+### Claim 2.2: The eigenvalues of A^2 are n + k - 1 = k^2 and k-1 which implies the eigenvalues of A are k and sqrt(k-1).
 Proof:
 Let x be an eigenvector of A^2. By (3) A has eigenvalue k and hence A^2 has eigenvalue k^2 with eigenvector j.  
 If x != j, then x is orthogonal to j, which means x inner product j = 0, which means sum of x_i is 0. 
 so A^2x = ((k−1)I+J)x = (k−1)x + Jx = (k-1)x. 
 
-Hence A has eigenvalues k and sqrt(k-1).
+Hence A has eigenvalues k (with multiplicity 1) and +sqrt(k-1) (with multiplicity r) and +sqrt(k-1) (with multiplicity s) where r+s=n-1.
 
-### Claim 2.4 k=2
+### Claim 2.3: k = 2
+The trace of A = 0, and should equal the sum of its eigenvalues, hence, k + r√k−1 − s√k−1 = 0. 
+So (r − s)^2(k − 1)=k^2 Thus (k − 1) divides k^2, which is only true for k = 2. 
+
+Conclusion, so G is a windmill graph.
+
 ## References
 
 https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_paper.pdf
