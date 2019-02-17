@@ -14,5 +14,9 @@ A Friendship graph cannot have subgraph ![C4] .
 - [Friendship Theorem](https://github.com/joshp112358/MT5821Combinatorics/wiki/Week-1:-Friendship-Theorem)
 - [Moore Graphs](https://github.com/joshp112358/MT5821Combinatorics/wiki/Week-1:-Moore-Graphs)
 - [Strongly Regular Graphs](https://github.com/joshp112358/MT5821Combinatorics/wiki/Week-1:-Strongly-Regular-Graphs)
-
 ## Week 2: Designs and Projective Planes
+- Projective Planes
+- Difference Sets
+- Friendship Theorem and Projective Planes
+- Affine Planes
+- Steiner Systems
