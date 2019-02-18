@@ -44,16 +44,16 @@ I will note and prove a few standard facts about A.
 ### Claim 2.1: ![A2] = kI + (J - I) 
 ![](https://i.ibb.co/vqDTZnL/Untitled-drawing-4.png)
 Proof: 
-If i != j, by the Path-2 condition, there exists a path of distance 2 between any 2 vertices, and hence the ijth entry of ![A2] is 1. 
-If i = j, then the ijth entry is a_i inner product a_i, where a_i is the ith column (or row) of A, and hence this is precisely the valency of G. 
+If ![idnej], by the Path-2 condition, there exists a path of distance 2 between any 2 vertices, and hence the ijth entry of ![A2] is 1. 
+If i = j, then the ijth entry is ![ai] inner product ![a_i], where ![ai] is the ith column (or row) of A, and hence this is precisely the valency of G, k. 
 To create the equation, one takes kI, add J, and eliminate over counting by subtracting I. 
-### Claim 2.2: The eigenvalues of A^2 are n + k - 1 = k^2 and k-1 which implies the eigenvalues of A are k and sqrt(k-1).
+### Claim 2.2: The eigenvalues of ![A2] are n + k - 1 = k^2 and k-1 which implies the eigenvalues of A are k and ![sqrtk-1].
 Proof:
-Let x be an eigenvector of A^2. By (3) A has eigenvalue k and hence A^2 has eigenvalue k^2 with eigenvector j.  
+Let x be an eigenvector of ![A2]. By (3) A has eigenvalue k and hence ![A2] has eigenvalue k^2 with eigenvector j.  
 If x != j, then x is orthogonal to j, which means x inner product j = 0, which means sum of x_i is 0. 
-so A^2x = ((k−1)I+J)x = (k−1)x + Jx = (k-1)x. 
+so ![A2] x = ((k−1)I+J)x = (k−1)x + Jx = (k-1)x. 
 
-Hence A has eigenvalues k (with multiplicity 1) and +sqrt(k-1) (with multiplicity r) and -sqrt(k-1) (with multiplicity s) where r+s=n-1.
+Hence A has eigenvalues k (with multiplicity 1) and +√k−1 (with multiplicity r) and -√k−1 (with multiplicity s) where r+s=n-1.
 
 ### Claim 2.3: k = 2
 The trace of A = 0, and should equal the sum of its eigenvalues, hence, k + r√k−1 − s√k−1 = 0. 
@@ -80,3 +80,8 @@ https://math.mit.edu/~apost/courses/18.204-2016/18.204_Elizabeth_Walker_final_pa
 [Av]: http://chart.apis.google.com/chart?cht=tx&chl=Av=[k,...,k]^T=kv
 [A2]: http://chart.apis.google.com/chart?cht=tx&chl=A^2
 [A2=]: http://chart.apis.google.com/chart?cht=tx&chl=A^2
+[sqrtk-1]: http://chart.apis.google.com/chart?cht=tx&chl=\sqrt(k-1)
+[ai]: http://chart.apis.google.com/chart?cht=tx&chl=a_i
+[aj]: http://chart.apis.google.com/chart?cht=tx&chl=a_j
+[idnej]: http://chart.apis.google.com/chart?cht=tx&chl=i\neq\j
+[
