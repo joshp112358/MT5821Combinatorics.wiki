@@ -53,7 +53,7 @@ Let x be an eigenvector of A^2. By (3) A has eigenvalue k and hence A^2 has eige
 If x != j, then x is orthogonal to j, which means x inner product j = 0, which means sum of x_i is 0. 
 so A^2x = ((k−1)I+J)x = (k−1)x + Jx = (k-1)x. 
 
-Hence A has eigenvalues k (with multiplicity 1) and +sqrt(k-1) (with multiplicity r) and +sqrt(k-1) (with multiplicity s) where r+s=n-1.
+Hence A has eigenvalues k (with multiplicity 1) and +sqrt(k-1) (with multiplicity r) and -sqrt(k-1) (with multiplicity s) where r+s=n-1.
 
 ### Claim 2.3: k = 2
 The trace of A = 0, and should equal the sum of its eigenvalues, hence, k + r√k−1 − s√k−1 = 0. 
