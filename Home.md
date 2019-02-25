@@ -1,5 +1,5 @@
 # MT5821 Advanced Combinatorics
-My personal notes from Course and Implementations. Taught by Professor Peter Cameron.
+Notes from Course and Implementations. Taught by Professor Peter Cameron.
 http://www-groups.mcs.st-andrews.ac.uk/~pjc/Teaching/MT5821/
 
 ## How to contribute
