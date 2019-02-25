@@ -16,7 +16,7 @@ The _Laplace spectrum_ of a graph is the spectrum of its Laplacian matrix.
 
 The _characteristic polynomial_ of A is the polynomial pA(θ) = det(θI − A)
 
-## Spectrum of graphs and matrices
+## #Examples of spectra of graphs
 
 The _nxn all-1 matrix_ J has rank 1, with eigenvector j =  [1,1,...,1] with eigenvalue n. The spectrum of J is n
 ^1 and 0^n−1, (i.e. eigenvalue n has multiplicity 1 and 0 has multiplicity n-1)
