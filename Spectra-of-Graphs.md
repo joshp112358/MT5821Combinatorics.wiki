@@ -8,7 +8,7 @@ The _Laplacian matrix_ of Γ is L = D - A, where D is the degree matrix of A.
 
 The _signless Laplacian matrix_ of Γ is Q = D + A. 
 
-A property of Laplacian and signless Laplacian matrices are that they are _positive semi definite_, that is they are symmetric with non-negative eigenvalues. Specifically, M is positive semi definite if v^TMv ≥ 0 for all v ∈ V.
+Laplacian and signless Laplacian matrices are that they are _positive semi definite_, that is they are symmetric with non-negative eigenvalues. Specifically, M is positive semi definite if v^TMv ≥ 0 for all v ∈ V.
 
 The _spectrum_ of a matrix is the set of its eigenvalues with its multiplicities. 
 
