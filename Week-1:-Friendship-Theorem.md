@@ -40,7 +40,6 @@ I will note and prove a few standard facts about A.
    5. Let A be a n×n real symmetric matrix. Then there is an orthogonal matrix P such that P−1AP is diagonal. 
       Equivalently, there is an orthonormal basis for Rn consisting of eigenvectors of A.
 
-![](https://i.ibb.co/h7YMmTZ/Untitled-drawing-2.png)
 ### Claim 2.1: ![A2] = kI + (J - I) 
 ![](https://i.ibb.co/vqDTZnL/Untitled-drawing-4.png)
 Proof: 
