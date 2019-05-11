@@ -41,7 +41,6 @@ I will note and prove a few standard facts about A.
       Equivalently, there is an orthonormal basis for Rn consisting of eigenvectors of A.
 
 ### Claim 2.1: ![A2] = kI + (J - I) 
-![](https://i.ibb.co/vqDTZnL/Untitled-drawing-4.png)
 Proof: 
 If ![idnej], by the Path-2 condition, there exists a path of distance 2 between any 2 vertices, and hence the ijth entry of ![A2] is 1. 
 If i = j, then the ijth entry is ![ai] inner product ![a_i], where ![ai] is the ith column (or row) of A, and hence this is precisely the valency of G, k. 
